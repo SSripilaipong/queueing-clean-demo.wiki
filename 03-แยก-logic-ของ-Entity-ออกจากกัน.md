@@ -29,7 +29,7 @@ thread ที่ 2 คือ `worker` ([/worker](/SSripilaipong/queueing-clean-d
 
 ![outbox serve](https://user-images.githubusercontent.com/31329910/173885740-b82b90a4-77f3-4594-90cd-e0d7dac9b7b0.png)
 
-แล้ว `worker` ก็จะได้รับ event นั้น (แบบ async) `worker` ก็จะไป trigger usecase อื่น ขึ้นมาทำงาน เพื่อ update Aggregate อีกตัวต่อไป
+แล้ว `worker` ก็จะได้รับ event นั้น (แบบ async) `worker` ก็จะไป trigger usecase อื่น ขึ้นมาทำงาน เพื่อ update Aggregate อีกตัวต่อไป (ไฟล์ [/worker/router.go](/SSripilaipong/queueing-clean-demo/tree/main/worker/router.go))
 
 ![worker router](https://user-images.githubusercontent.com/31329910/173886282-a36543e3-e0a6-4627-94c9-9a593a6c52be.png)
 
