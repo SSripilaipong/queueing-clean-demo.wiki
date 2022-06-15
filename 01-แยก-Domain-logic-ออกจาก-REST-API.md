@@ -23,3 +23,5 @@
 ![DoctorQueue ToResponse](https://user-images.githubusercontent.com/31329910/173829943-48586adb-33ea-416e-8718-e683d1fc6ab3.png)
 
 ส่วนใน REST API handler เราก็ต้องทำส่วนที่แปลงจาก HTTP Request ไปเป็น Domain Request เช่นใน [/rest/routes/create_visit/request.go](/SSripilaipong/queueing-clean-demo/tree/main/rest/routes/create_visit/request.go)
+
+![create_visit MakeRequest](https://user-images.githubusercontent.com/31329910/173831144-054ffa91-e492-43c2-bd3f-90a3d289824e.png)
