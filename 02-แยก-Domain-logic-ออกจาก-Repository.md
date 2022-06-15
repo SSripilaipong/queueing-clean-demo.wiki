@@ -14,8 +14,9 @@ Domain model ที่เราใช้ในการคำนวณในส�
 โค้ดหลักไม่ขึ้นกับยี่ห้อของ Database ทำให้สามารถเปลี่ยน Database ในอนาคตได้ง่ายกว่า
 
 # ข้อเสีย
-เหมือนข้อก่อนหน้า คือเพิ่มงานดูแลการแปลง Domain models ไปเป็น DTOs และแปลงกลับ
-
+- เหมือนข้อก่อนหน้า คือเพิ่มงานดูแลการแปลง Domain models ไปเป็น DTOs และแปลงกลับ
+- `read-modify-write` ทำงานช้ากว่าการใช้ SQL คำนวณบน Database เลย (แต่ในหลาย ๆ ครั้ง เราอาจจะต้องการ `Maintainability over Performance`...?)
+- `read-modify-write` อาจจะทำไม่ได้ ถ้าเราต้องการอัพเดตหลาย Entity พร้อม ๆ กัน ...ดูต่อหัวข้อ `แยก logic ของ Entity ออกจากกัน`
 
 # ตัวอย่าง
 ใน Repository ควรจะรับข้อมูล entity ในรูปแบบที่เป็น Representation ซึ่งเป็น DTO เท่านั้น ไม่ใช่ Domain model จริง อย่างเช่น `IDoctorQueueRepo` ในไฟล์ [/domain/manage_doctor_queue/doctor_queue_repo.go](/SSripilaipong/queueing-clean-demo/tree/main/domain/manage_doctor_queue/doctor_queue_repo.go) ที่มี input/output เป็น `DoctorQueueRepr` ซึ่งเป็น Representation DTO แทนที่จะเป็น Domain model คือตัว `DoctorQueue` ของจริง
