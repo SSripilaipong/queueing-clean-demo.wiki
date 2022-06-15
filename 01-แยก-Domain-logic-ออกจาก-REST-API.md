@@ -1,12 +1,11 @@
-# แยก Domain logic ออกจาก REST API
 ควรใช้ **DTOs** คั่นระหว่าง Usecase (หรือเรียกว่า Service) ทั้ง parameters ของ Usecase method (หรือเรียกว่า Domain Request) และ return value ของ Usecase method (หรือเรียกว่า Domain Response)
 
-## ข้อดี
+# ข้อดี
 ทำให้เราสามารถเปลี่ยน model/algorithm/data structure ข้างในส่วนของ Domain ได้ โดยที่ไม่กระทบกับ REST API
 
 หรือกลับกันคือเราสามารถแก้ request/response/headers ใด ๆ ของ REST API ได้โดยที่ไม่กระทบกับโค้ดของ Domain
 
-## ข้อเสีย
+# ข้อเสีย
 
 หมายความว่าเราต้องทำตัวที่ใช้แปลงข้อมูลไปกลับระหว่าง request/response กับตัว model ของเราเพิ่มเติม เวลาเราแก้ model/data structure ใน domain เราก็ต้องมาแก้ตัวแปลงนี้
 
@@ -14,7 +13,7 @@
 
 **ความเห็นส่วนตัว:** เพราะงั้นอาจจะเอาไว้ทำหลังจาก model ต่าง ๆ นิ่งแล้ว ประมาณหนึ่ง
 
-## ตัวอย่าง
+# ตัวอย่าง
 อันนี้คือ interface ของ Usecase ในโค้ดตัวอย่าง ที่ [/domain/usecase.go](/SSripilaipong/queueing-clean-demo/tree/main/domain/usecase.go) ทั้ง input และ output เป็น DTOs ทั้งหมด
 
 ![usecase interface](https://user-images.githubusercontent.com/31329910/173826727-c6fa6d4a-ce54-4c23-bc8e-92a1c5d75b92.png)
