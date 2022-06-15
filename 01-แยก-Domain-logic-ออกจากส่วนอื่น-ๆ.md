@@ -15,10 +15,10 @@
 **ความเห็นส่วนตัว:** เพราะงั้นอาจจะเอาไว้ทำหลังจาก model ต่าง ๆ นิ่งแล้ว ประมาณหนึ่ง
 
 ## ตัวอย่าง
-อันนี้คือ interface ของ Usecase ในโค้ดตัวอย่าง ที่ [/domain/usecase.go](/SSripilaipong/queueing-clean-demo/domain/usecase.go) ทั้ง input และ output เป็น DTOs ทั้งหมด
+อันนี้คือ interface ของ Usecase ในโค้ดตัวอย่าง ที่ [/domain/usecase.go](/SSripilaipong/queueing-clean-demo/tree/main/domain/usecase.go) ทั้ง input และ output เป็น DTOs ทั้งหมด
 
 ![usecase interface](https://user-images.githubusercontent.com/31329910/173826727-c6fa6d4a-ce54-4c23-bc8e-92a1c5d75b92.png)
 
-ทำให้ในส่วนของ Domain model ต้องมี method ที่ใช้แปลงไปเป็น Response เช่นใน [/domain/manage_doctor_queue/internal/doctor_queue.go](/SSripilaipong/queueing-clean-demo/domain/manage_doctor_queue/internal/doctor_queue.go)
+ทำให้ในส่วนของ Domain model ต้องมี method ที่ใช้แปลงไปเป็น Response เช่นใน [/domain/manage_doctor_queue/internal/doctor_queue.go](/SSripilaipong/queueing-clean-demo/tree/main/domain/manage_doctor_queue/internal/doctor_queue.go)
 
 ![DoctorQueue ToResponse](https://user-images.githubusercontent.com/31329910/173829943-48586adb-33ea-416e-8718-e683d1fc6ab3.png)
