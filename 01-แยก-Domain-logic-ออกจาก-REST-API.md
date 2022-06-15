@@ -1,6 +1,6 @@
 ควรใช้ **DTOs** คั่นระหว่าง Usecase (หรือเรียกว่า Service) ทั้ง parameters ของ Usecase method (หรือเรียกว่า Domain Request) และ return value ของ Usecase method (หรือเรียกว่า Domain Response)
 
-**ในส่วนของ Domain ไม่ควรมี library ของ REST API หรืออะไรมาปนทั้งนั้น**
+**ในส่วนของ Domain ไม่ควรมีโค้ด library ของ REST API หรืออะไรมาปนทั้งนั้น**
 
 # ข้อดี
 ทำให้เราสามารถเปลี่ยน model/algorithm/data structure ข้างในส่วนของ Domain ได้ โดยที่ไม่กระทบกับ REST API
